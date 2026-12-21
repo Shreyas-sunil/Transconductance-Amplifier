@@ -74,6 +74,17 @@ def mdfrgc_t(x, cpd=0.45e-12, cl=50e-15):
 
 
 # --------------------------------------------------------------------------------------
+# 2c. NEW: trimmable negative-RC TIA + source-degenerated input bias sink.  Mb dominates the
+#     low-frequency noise; a resistor Rs in its source cuts its noise gm -> gm/(1+gm Rs) at a
+#     small headroom cost.  rs -> 0 recovers mdfrgc_t.
+# --------------------------------------------------------------------------------------
+def mdfrgc_d(x, cpd=0.45e-12, cl=50e-15):
+    el = [e for e in mdfrgc_t(x, cpd, cl) if e[1] != 'Mb']
+    return el + [('M', 'Mb', 'in', 'vbn', 'sb', '0', 'n', x['wb'], 200),
+                 ('R', 'Rs', 'sb', '0', x['rs'])]
+
+
+# --------------------------------------------------------------------------------------
 # 3. Shaaban et al., IJCTA 53 (2025) - current-mirror TIA with feedback + shunt peaking.
 #    Full text unavailable: reconstructed from the abstract and figure captions only
 #    (diode-connected input, mirror with gain, shunt feedback Rf, peaking at the load).
@@ -147,6 +158,8 @@ BOUNDS = {
                    w3=(0.3, 40), r3=(10, 20e3), c3=(5e-15, 5e-12)),
     'mdfrgc_t': dict(wb=(0.5, 40), w1=(1, 80), w2=(1, 60), r1=(200, 20e3), r2=(500, 50e3),
                      w3=(0.3, 40), r3=(10, 20e3), c3=(5e-15, 5e-12), wr3=(0.3, 20), vc=(0.0, 1.0)),
+    'mdfrgc_d': dict(wb=(0.5, 40), w1=(1, 80), w2=(1, 60), r1=(200, 20e3), r2=(500, 50e3),
+                     w3=(0.3, 40), r3=(10, 20e3), c3=(5e-15, 5e-12), wr3=(0.3, 20), vc=(0.0, 1.0), rs=(1, 3e3)),
     'shaaban_L': dict(wp1=(1, 100), w1=(1, 80), w2=(1, 160), rf=(50, 20e3), rl=(50, 10e3), lp=(0.1e-9, 20e-9)),
     'shaaban_AN': dict(wp1=(1, 100), w1=(1, 80), w2=(1, 160), rf=(50, 20e3), wa=(1, 100), rg=(100, 100e3)),
     'shaaban_AP': dict(wp1=(1, 100), w1=(1, 80), w2=(1, 160), rf=(50, 20e3), wa=(1, 100), rg=(100, 100e3), rl=(100, 1e6)),
@@ -164,6 +177,7 @@ def make(name, x, **kw):
     if name == 'rgc': return rgc(x, **kw)
     if name == 'mdfrgc': return mdfrgc(x, **kw)
     if name == 'mdfrgc_t': return mdfrgc_t(x, **kw)
+    if name == 'mdfrgc_d': return mdfrgc_d(x, **kw)
     if name.startswith('shaaban_'): return shaaban(x, peak=name.split('_')[1], **kw)
     if name == 'pf_tia': return pf_tia(x, **kw)
     if name == 'cm_nrc_d1': return cm_nrc(x, tap='d1', **kw)

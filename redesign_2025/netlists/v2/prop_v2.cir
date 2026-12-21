@@ -1,0 +1,36 @@
+* prop_v2: low-noise trimmable negative-RC RGC TIA (PTM 90 nm, 1 V)
+.include ../../models/ptm90.lib
+.temp 35
+Vdd vdd 0 dc 1
+Cpd in 0 450f
+CL out 0 50f
+Iin 0 in dc 0 ac 1
+Ibn vdd vbn dc 20u
+Mdn vbn vbn 0 0 nmos90 W=1u L=200n AD=0.2p AS=0.2p PD=2.4u PS=2.4u
+Cbn vbn 0 2p
+Rf vbn vbf 100k
+Cf vbf 0 10p
+Mb in vbf 0 0 nmos90 W=8.629u L=200n AD=1.726p AS=1.726p PD=17.66u PS=17.66u
+M1 out x in 0 nmos90 W=9.87u L=100n AD=1.974p AS=1.974p PD=20.14u PS=20.14u
+M2 x in 0 0 nmos90 W=27.7u L=100n AD=5.541p AS=5.541p PD=55.81u PS=55.81u
+R2 vdd x 302.9
+R1 vdd out 2.5185k
+M3 x out s3 0 nmos90 W=6.595u L=100n AD=1.319p AS=1.319p PD=13.59u PS=13.59u
+R3 s3 0 425.16
+C3 s3 0 238.81f
+Mr3 s3 vc 0 0 nmos90 W=16.51u L=100n AD=3.301p AS=3.301p PD=33.41u PS=33.41u
+Vc vc 0 dc 100m
+.control
+set noaskquit
+op
+print i(vdd) v(in) v(x) v(out)
+ac dec 50 1meg 20g
+meas ac z0 find vdb(out) at=10meg
+let zt = vdb(out)
+meas ac zpk max zt
+meas ac f3 when vdb(out)=64.98 fall=last
+noise v(out) iin dec 50 1meg 2.7g
+setplot noise2
+print inoise_total
+.endc
+.end

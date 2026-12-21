@@ -86,7 +86,7 @@ def spectre(elems):
 def run(net):
     f = os.path.join(TMP, f'r{os.getpid()}_{next(_cnt)}.cir')
     open(f, 'w').write(net)
-    r = subprocess.run(['ngspice', '-b', f], capture_output=True, text=True, cwd=TMP, timeout=300)
+    r = subprocess.run(['ngspice', '-b', f], capture_output=True, text=True, cwd=TMP, timeout=float(os.environ.get("SPICE_TO", "300")))
     return r.stdout + r.stderr
 
 
