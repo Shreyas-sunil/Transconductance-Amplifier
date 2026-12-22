@@ -1,0 +1,36 @@
+* prop_v2_nopeak: prop_v2 re-sized for zero peaking, PTM 90 nm, 1 V
+.include ../../models/ptm90.lib
+.temp 35
+Vdd vdd 0 dc 1
+Cpd in 0 450f
+CL out 0 50f
+Iin 0 in dc 0 ac 1
+Ibn vdd vbn dc 20u
+Mdn vbn vbn 0 0 nmos90 W=1u L=200n AD=0.2p AS=0.2p PD=2.4u PS=2.4u
+Cbn vbn 0 2p
+Rf vbn vbf 225.64k
+Cf vbf 0 10p
+Mb in vbf 0 0 nmos90 W=9.414u L=200n AD=1.883p AS=1.883p PD=19.23u PS=19.23u
+M1 out x in 0 nmos90 W=9.663u L=100n AD=1.933p AS=1.933p PD=19.73u PS=19.73u
+M2 x in 0 0 nmos90 W=25.82u L=100n AD=5.165p AS=5.165p PD=52.05u PS=52.05u
+R2 vdd x 380.39
+R1 vdd out 2.5151k
+M3 x out s3 0 nmos90 W=6.314u L=100n AD=1.263p AS=1.263p PD=13.03u PS=13.03u
+R3 s3 0 750.51
+C3 s3 0 160.62f
+Mr3 s3 vc 0 0 nmos90 W=2.618u L=100n AD=0.5237p AS=0.5237p PD=5.637u PS=5.637u
+Vc vc 0 dc 423.32m
+.control
+set noaskquit
+op
+print i(vdd) v(in) v(x) v(out)
+ac dec 50 1meg 20g
+meas ac z0 find vdb(out) at=10meg
+let zt = vdb(out)
+meas ac zpk max zt
+meas ac f3 when vdb(out)=65.03 fall=last
+noise v(out) iin dec 50 1meg 2.7g
+setplot noise2
+print inoise_total
+.endc
+.end

@@ -1,9 +1,10 @@
-"""AC gain, input-noise spectrum and 20 uA step for base / prop_opt / prop_v2 (TT 35C 1V). Writes ../results/v2_curves.npz"""
+"""AC gain, input-noise spectrum and 20 uA step for base / prop_opt / prop_v2 / prop_v2_nopeak (TT 35C 1V). Writes ../results/v2_curves.npz"""
 import json, sys, numpy as np, lib, circuits as C, circuits_v2 as V
 BEST = sys.argv[1] if len(sys.argv) > 1 else '../results/v2/prop_v2_final.json'
 D = [('Base paper', C.make('mdfrgc', json.load(open('../results/char_mdfrgc.json'))['x'])),
      ('prop_opt', C.make('mdfrgc_t', json.load(open('../results/opt/noise_mdfrgc_t_s2.json'))['x'])),
-     ('prop_v2', V.prop_v2(json.load(open(BEST))['x'], 'f'))]
+     ('prop_v2', V.prop_v2(json.load(open(BEST))['x'], 'f')),
+     ('prop_v2_nopeak', V.prop_v2(json.load(open('../results/v2/prop_v2_nopeak.json'))['x'], 'f'))]
 out = {}
 for i, (n, el) in enumerate(D):
     d = lib.measure(el, ppd=50, fstop=2e10)

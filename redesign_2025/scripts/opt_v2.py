@@ -57,8 +57,8 @@ def cost(v):
     try: s = evaluate(decode(v))
     except Exception: return 1e3
     if s is None or not np.isfinite(s['pwr']): return 1e3
-    PKM = float(os.environ.get('PKMAX', '1.0'))
-    p = 20 * max(0, s['pwr'] / PMAX - 1) + 30 * max(0, s['pk'] - PKM) + 3 * max(0, s['dip'] - 1)
+    PKM, DIPM = float(os.environ.get('PKMAX', '1.0')), float(os.environ.get('DIPMAX', '1.0'))
+    p = 20 * max(0, s['pwr'] / PMAX - 1) + 30 * max(0, s['pk'] - PKM) + 3 * max(0, s['dip'] - DIPM)
     p += 100 * max(0, 0.03 - s["sat"]) + 3 * max(0, ZMIN - s["z0db"]) + 40 * max(0, np.log(FMIN / s["f3"]))
     return np.log(s['noise']) + p
 
