@@ -1,0 +1,23 @@
+// Library name: TIA_REV
+// Cell name: base_nom
+// View name: schematic
+R3 (s3 0) resistor r=2.32K
+R2 (vdd! x) resistor r=831
+R1 (vdd! out) resistor r=2.458K
+Mdn (vbn vbn 0 0) gpdk090_nmos1v w=(1u) l=200n as=280f ad=280f ps=2.56u \
+        pd=2.56u m=(1)*(1) simM=(1)*(1)
+M3 (x out s3 0) gpdk090_nmos1v w=(4.74u) l=100n as=1.3272p ad=1.3272p \
+        ps=10.04u pd=10.04u m=(1)*(1) simM=(1)*(1)
+M2 (x in 0 0) gpdk090_nmos1v w=(15.175u) l=100n as=4.249p ad=2.428p \
+        ps=30.91u pd=15.495u m=(1)*(2) simM=(1)*(2)
+Mb (in vbn 0 0) gpdk090_nmos1v w=(7.995u) l=200n as=2.2386p ad=2.2386p \
+        ps=16.55u pd=16.55u m=(1)*(1) simM=(1)*(1)
+M1 (out x in 0) gpdk090_nmos1v w=(6.66u) l=100n as=1.8648p ad=1.8648p \
+        ps=13.88u pd=13.88u m=(1)*(1) simM=(1)*(1)
+Cbn (vbn 0) capacitor c=2p
+C3 (s3 0) capacitor c=90.27f
+Cpd (in 0) capacitor c=450f
+CL (out 0) capacitor c=50f
+Ibn (vdd! vbn) isource dc=20u type=dc
+Iin (in 0) isource dc=0 mag=1 type=dc
+Vdd (vdd! 0) vsource dc=1 type=dc

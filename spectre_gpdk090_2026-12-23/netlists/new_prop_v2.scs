@@ -1,0 +1,28 @@
+// Library name: IMCD_PROJ
+// Cell name: TIA_NOISELESS_231226
+// View name: schematic
+R2 (vdd x) resistor r=302.9
+R1 (vdd out) resistor r=2.5185k
+Rf (vbn vbf) resistor r=100k
+R3 (s3 0) resistor r=425.16
+CL (out 0) capacitor c=50f
+Cpd (in 0) capacitor c=450f
+Cf (vbf 0) capacitor c=10p
+Cbn (vbn 0) capacitor c=2p
+C3 (s3 0) capacitor c=238.81f
+M3 (x out s3 0) gpdk090_nmos1v w=(6.595u) l=100n as=1.319p ad=1.319p \
+        ps=13.59u pd=13.59u m=(1)*(1) simM=(1)*(1)
+M2 (x in 0 0) gpdk090_nmos1v w=(27.7u) l=100n as=5.54p ad=5.54p ps=55.8u \
+        pd=55.8u m=(1)*(1) simM=(1)*(1)
+Mb (in vbf 0 0) gpdk090_nmos1v w=(8.629u) l=200n as=1.726p ad=1.726p \
+        ps=17.66u pd=17.66u m=(1)*(1) simM=(1)*(1)
+M1 (out x in 0) gpdk090_nmos1v w=(9.87u) l=100n as=1.974p ad=1.974p \
+        ps=20.14u pd=20.14u m=(1)*(1) simM=(1)*(1)
+Mdn (vbn vbn 0 0) gpdk090_nmos1v w=(1u) l=200n as=0.2p ad=0.2p ps=2.4u \
+        pd=2.4u m=(1)*(1) simM=(1)*(1)
+Mr3 (s3 vc 0 0) gpdk090_nmos1v w=(16.51u) l=100n as=3.302p ad=3.302p \
+        ps=33.42u pd=33.42u m=(1)*(1) simM=(1)*(1)
+Iin (0 in) isource dc=0 mag=1 type=dc
+Ibn (vdd vbn) isource dc=20u type=dc
+Vdd (vdd 0) vsource dc=1 type=dc
+Vc (vc 0) vsource dc=100m type=dc
