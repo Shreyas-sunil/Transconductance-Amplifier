@@ -1,0 +1,18 @@
+Mdn (vbn vbn 0 0) gpdk090_nmos1v w=1u l=0.2u as=0.28p ad=0.28p ps=2.56u pd=2.56u m=1 simM=1
+Mb (in vbf 0 0) gpdk090_nmos1v w=1.08u l=0.2u as=0.2052p ad=0.1728p ps=1.73u pd=1.4u m=8 simM=8
+M1 (out x in 0) gpdk090_nmos1v w=1.975u l=0.1u as=0.3634p ad=0.3634p ps=2.738u pd=2.738u m=5 simM=5
+M2 (x in 0 0) gpdk090_nmos1v w=1.98u l=0.1u as=0.3507p ad=0.3168p ps=2.617u pd=2.3u m=14 simM=14
+M3 (x out s3 0) gpdk090_nmos1v w=1.65u l=0.1u as=0.363p ad=0.264p ps=2.915u pd=1.97u m=4 simM=4
+Mr3 (s3 vc 0 0) gpdk090_nmos1v w=2.065u l=0.1u as=0.3923p ad=0.3304p ps=2.961u pd=2.385u m=8 simM=8
+R1 (out vdd 0) gpdk090_resnsppoly w=0.8u l=5.035u
+R2 (x vdd 0) gpdk090_resnsnpoly w=1.5u l=4.545u
+R3 (s3 0 0) gpdk090_resnsnpoly w=2u l=8.5u
+Rf (vbn vbf 0) gpdk090_resnsppoly w=1.5u l=375u
+Cf (vbf 0) gpdk090_mimcap area=120.56p perim=43.92u m=80
+Cbn (vbn 0) gpdk090_mimcap area=120.56p perim=43.92u m=16
+C3 (s3 0) gpdk090_mimcap area=115.13p perim=42.92u m=2
+Cpd (in 0) capacitor c=450f
+CL (out 0) capacitor c=50f
+Ibn (vdd vbn) isource dc=20u type=dc
+Vdd (vdd 0) vsource dc=1 type=dc
+Vc (vc 0) vsource dc=100m type=dc

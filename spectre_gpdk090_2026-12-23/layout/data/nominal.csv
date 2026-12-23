@@ -1,0 +1,15 @@
+metric,unit,schematic_ideal_RC,pdk_devices_no_wiring,post_layout_estimated
+gain,dBohm,67.98,67.98,67.93
+f3,GHz,1.059,0.987,0.899
+peaking,dB,0.00,0.00,0.00
+group_delay_variation,ps,83.3,88.8,95.8
+vout_dc,V,0.604,0.589,0.588
+In_avg_1MHz_to_f3,pA/rtHz,7.05,6.98,6.99
+In_integrated_to_2.5GHz,nA,467,465,482
+irms_output_referred_to_input,nA,384,367,341
+sensitivity_BER1e-12,uApp,5.40,5.16,4.79
+spot_noise_1GHz,pA/rtHz,7.92,7.90,8.11
+power,mW,1.243,1.244,1.211
+Zin_1MHz,ohm,38.0,37.5,40.9
+Zin_1GHz,ohm,46.8,46.8,61.8
+Zout_1MHz,ohm,2544.0,2542.7,2530.4

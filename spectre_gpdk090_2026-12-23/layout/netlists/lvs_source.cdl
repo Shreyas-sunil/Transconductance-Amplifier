@@ -1,0 +1,15 @@
+.SUBCKT TIA_NOISELESS_LAY in out vdd gnd vc vbn
+MM1 out x in gnd nmos1v w=9.875u l=0.1u m=1
+MM2 x in gnd gnd nmos1v w=27.72u l=0.1u m=1
+MM3 x out s3 gnd nmos1v w=6.6u l=0.1u m=1
+MMb in vbf gnd gnd nmos1v w=8.64u l=0.2u m=1
+MMdn vbn vbn gnd gnd nmos1v w=1.0u l=0.2u m=1
+MMr3 s3 vc gnd gnd nmos1v w=16.52u l=0.1u m=1
+RR1 out vdd 2518.67 $SUB=gnd $[resnsppoly] w=0.8u l=5.035u
+RR2 x vdd 302.833 $SUB=gnd $[resnsnpoly] w=1.5u l=4.545u
+RR3 s3 gnd 425 $SUB=gnd $[resnsnpoly] w=2u l=8.5u
+RRf vbn vbf 100000 $SUB=gnd $[resnsppoly] w=1.5u l=375u
+CCf vbf gnd 120.5604p $[mimcap] w=10.98u l=10.98u m=80
+CCbn vbn gnd 120.5604p $[mimcap] w=10.98u l=10.98u m=16
+CC3 s3 gnd 115.1329p $[mimcap] w=10.73u l=10.73u m=2
+.ENDS

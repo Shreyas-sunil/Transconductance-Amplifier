@@ -1,0 +1,118 @@
+// post-layout netlist, estimated parasitics
+Mdn (Mdn_d Mdn_g Mdn_s 0) gpdk090_nmos1v w=1u l=0.2u as=0.28p ad=0.28p ps=2.56u pd=2.56u m=1 simM=1
+Mb (Mb_d Mb_g Mb_s 0) gpdk090_nmos1v w=1.08u l=0.2u as=0.2052p ad=0.1728p ps=1.73u pd=1.4u m=8 simM=8
+M1 (M1_d M1_g M1_s 0) gpdk090_nmos1v w=1.975u l=0.1u as=0.3634p ad=0.3634p ps=2.738u pd=2.738u m=5 simM=5
+M2 (M2_d M2_g M2_s 0) gpdk090_nmos1v w=1.98u l=0.1u as=0.3507p ad=0.3168p ps=2.617u pd=2.3u m=14 simM=14
+M3 (M3_d M3_g M3_s 0) gpdk090_nmos1v w=1.65u l=0.1u as=0.363p ad=0.264p ps=2.915u pd=1.97u m=4 simM=4
+Mr3 (Mr3_d Mr3_g Mr3_s 0) gpdk090_nmos1v w=2.065u l=0.1u as=0.3923p ad=0.3304p ps=2.961u pd=2.385u m=8 simM=8
+R1 (R1_p R1_m 0) gpdk090_resnsppoly w=0.8u l=5.035u
+R2 (R2_p R2_m 0) gpdk090_resnsnpoly w=1.5u l=4.545u
+R3 (R3_p R3_m 0) gpdk090_resnsnpoly w=2u l=8.5u
+Rf (Rf_p Rf_m 0) gpdk090_resnsppoly w=1.5u l=375u
+Cf (vbf gnd_8) gpdk090_mimcap area=120.56p perim=43.92u m=80
+Cbn (vbn_1 gnd_8) gpdk090_mimcap area=120.56p perim=43.92u m=16
+C3 (s3_3 gnd_7) gpdk090_mimcap area=115.13p perim=42.92u m=2
+Rp0 (in in_1) resistor r=1.378
+Rp1 (in_1 in_2) resistor r=0.2685
+Rp2 (in_2 in_3) resistor r=0.3165
+Rp3 (x x_1) resistor r=0.8573
+Rp4 (x_1 x_2) resistor r=0.6398
+Rp5 (x_2 x_3) resistor r=2.071
+Rp6 (out out_1) resistor r=0.18
+Rp7 (out_1 out_2) resistor r=2.05
+Rp8 (out_2 out_3) resistor r=0.8685
+Rp9 (s3 s3_1) resistor r=0.747
+Rp10 (s3_1 s3_2) resistor r=1.882
+Rp11 (s3_2 s3_3) resistor r=2.625
+Rp12 (vc vc_1) resistor r=3.13
+Rp13 (vbf vbf_1) resistor r=0.669
+Rp14 (vbf_1 vbf_2) resistor r=3.688
+Rp15 (vbn vbn_1) resistor r=0.405
+Rp16 (vbn_1 vbn_2) resistor r=0.15
+Rp17 (vbn_2 vbn_3) resistor r=0.1012
+Rp18 (vbn_3 vbn_4) resistor r=0.1102
+Rp19 (vdd vdd_1) resistor r=1.625
+Rp20 (vdd_1 vdd_2) resistor r=0.115
+Rp21 (0 gnd_1) resistor r=0.2195
+Rp22 (gnd_1 gnd_2) resistor r=0.1505
+Rp23 (gnd_2 gnd_3) resistor r=0.315
+Rp24 (gnd_3 gnd_4) resistor r=0.054
+Rp25 (gnd_4 gnd_5) resistor r=0.364
+Rp26 (gnd_5 gnd_6) resistor r=0.7645
+Rp27 (gnd_6 gnd_7) resistor r=0.22
+Rp28 (gnd_7 gnd_8) resistor r=0.001
+Rp29 (vbn_4 Mdn_d) resistor r=8.657
+Rp30 (vbn_2 Mdn_g) resistor r=61.56
+Rp31 (gnd_1 Mdn_s) resistor r=7.117
+Rp32 (in_1 Mb_d) resistor r=3.547
+Rp33 (vbf_1 Mb_g) resistor r=11.05
+Rp34 (gnd_2 Mb_s) resistor r=1.58
+Rp35 (out_3 M1_d) resistor r=3.281
+Rp36 (x M1_g) resistor r=32.12
+Rp37 (in_2 M1_s) resistor r=1.737
+Rp38 (x_1 M2_d) resistor r=0.997
+Rp39 (in_3 M2_g) resistor r=12.84
+Rp40 (gnd_4 M2_s) resistor r=1.008
+Rp41 (x_2 M3_d) resistor r=3.915
+Rp42 (out_2 M3_g) resistor r=37
+Rp43 (s3 M3_s) resistor r=3.429
+Rp44 (s3_1 Mr3_d) resistor r=3.314
+Rp45 (vc_1 Mr3_g) resistor r=22.82
+Rp46 (gnd_5 Mr3_s) resistor r=1.161
+Rp47 (out_1 R1_p) resistor r=2.855
+Rp48 (vdd_1 R1_m) resistor r=2.089
+Rp49 (x_3 R2_p) resistor r=3.015
+Rp50 (vdd_2 R2_m) resistor r=2.039
+Rp51 (s3_2 R3_p) resistor r=2.695
+Rp52 (gnd_6 R3_m) resistor r=2.755
+Rp53 (vbn_3 Rf_p) resistor r=1.735
+Rp54 (vbf_2 Rf_m) resistor r=3.485
+Cp0 (in 0) capacitor c=1.586f
+Cp1 (in_1 0) capacitor c=1.586f
+Cp2 (in_2 0) capacitor c=1.586f
+Cp3 (in_3 0) capacitor c=1.586f
+Cp4 (out 0) capacitor c=1.805f
+Cp5 (out_1 0) capacitor c=1.805f
+Cp6 (out_2 0) capacitor c=1.805f
+Cp7 (out_3 0) capacitor c=1.805f
+Cp8 (s3 0) capacitor c=3.624f
+Cp9 (s3_1 0) capacitor c=3.624f
+Cp10 (s3_2 0) capacitor c=3.624f
+Cp11 (s3_3 0) capacitor c=3.624f
+Cp12 (vbf 0) capacitor c=22.13f
+Cp13 (vbf_1 0) capacitor c=22.13f
+Cp14 (vbf_2 0) capacitor c=22.13f
+Cp15 (vbn 0) capacitor c=3.371f
+Cp16 (vbn_1 0) capacitor c=3.371f
+Cp17 (vbn_2 0) capacitor c=3.371f
+Cp18 (vbn_3 0) capacitor c=3.371f
+Cp19 (vbn_4 0) capacitor c=3.371f
+Cp20 (vc 0) capacitor c=2.537f
+Cp21 (vc_1 0) capacitor c=2.537f
+Cp22 (x 0) capacitor c=3.467f
+Cp23 (x_1 0) capacitor c=3.467f
+Cp24 (x_2 0) capacitor c=3.467f
+Cp25 (x_3 0) capacitor c=3.467f
+Cp26 (in_2 out_2) capacitor c=0.6164f
+Cp27 (in_2 vbf_1) capacitor c=0.2653f
+Cp28 (in_2 vbn_2) capacitor c=0.1541f
+Cp29 (in_2 x_2) capacitor c=0.3814f
+Cp30 (out_2 s3_2) capacitor c=0.3188f
+Cp31 (out_2 vc_1) capacitor c=0.07703f
+Cp32 (out_2 vdd_1) capacitor c=0.2225f
+Cp33 (out_2 x_2) capacitor c=0.4356f
+Cp34 (s3_2 vc_1) capacitor c=0.2331f
+Cp35 (s3_2 x_2) capacitor c=0.5974f
+Cp36 (vbf_1 vbn_2) capacitor c=0.5928f
+Cp37 (vbf_1 vc_1) capacitor c=0.2105f
+Cp38 (vbf_1 vdd_1) capacitor c=0.3312f
+Cp39 (vbn_2 vc_1) capacitor c=0.2365f
+Cp40 (vbn_2 vdd_1) capacitor c=0.4006f
+Cp41 (vc_1 vdd_1) capacitor c=0.2003f
+Cp42 (vc_1 x_2) capacitor c=0.09644f
+Cp43 (vdd_1 x_2) capacitor c=0.2003f
+Cpd (in 0) capacitor c=450f
+CL (out 0) capacitor c=50f
+Ibn (vdd vbn) isource dc=20u type=dc
+Vdd (vdd 0) vsource dc=1 type=dc
+Vc (vc 0) vsource dc=100m type=dc

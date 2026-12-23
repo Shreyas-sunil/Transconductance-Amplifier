@@ -1,0 +1,8 @@
+Assura 4.1, gpdk090 v4.6, cell IMCD_PROJ/TIA_NOISELESS_LAY, 2026-12-24
+DRC (drc.rul, default switches): 0 errors (TIA.err is 0 bytes)
+LVS (extract.rul, compare.rul) against netlists/lvs_source.cdl: Schematic and Layout Match
+  devices after reduction (schematic/layout): nmos1v 6/6, resnsnpoly 2/2, resnsppoly 2/2, mimcap 3/3
+  layout devices before reduction: nmos1v 40, resnsnpoly 2, resnsppoly 26, mimcap 98
+  nets 9/9, unmatched 0
+Layout database: 108 instances, 1659 shapes
+GDS export: 0 errors, 1 warning

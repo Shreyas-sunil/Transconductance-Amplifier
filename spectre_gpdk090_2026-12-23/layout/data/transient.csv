@@ -1,0 +1,19 @@
+metric,unit,schematic,post_layout
+step_overshoot,%,0.0,0.0
+step_settle_2pct,ps,708,814
+step_rise_10_90,ps,348,406
+eye_height_1Gbps,mV,49.53,48.71
+eye_height_2.5Gbps,mV,39.13,36.02
+eye_height_3Gbps,mV,35.94,31.88
+eye_height_5Gbps,mV,20.22,13.68
+eye_height_2.5Gbps_with_noise,mV,35.44,33.49
+eye_height_5Gbps_with_noise,mV,17.48,12.16
+eye_open_2.5Gbps,% of swing,78,72
+eye_open_5Gbps,% of swing,40,27
+jitter_pp_2.5Gbps,ps,23.1,32.6
+jitter_pp_5Gbps,ps,46.9,66.2
+dc_overload_1dB,uA,146,152
+THD_10uA_100MHz,%,0.06,0.05
+THD_20uA_100MHz,%,0.18,0.15
+THD_50uA_100MHz,%,1.21,1.05
+THD_100uA_100MHz,%,28.78,24.58
