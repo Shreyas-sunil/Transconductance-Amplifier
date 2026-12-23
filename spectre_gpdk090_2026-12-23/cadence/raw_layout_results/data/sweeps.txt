@@ -1,0 +1,29 @@
+VC 0.00 g=67.93 f3=0.898 pk=0.00 dip=1.37 gdv=95.9 vout=0.588
+VC 0.05 g=67.93 f3=0.898 pk=0.00 dip=1.37 gdv=95.9 vout=0.588
+VC 0.10 g=67.93 f3=0.899 pk=0.00 dip=1.37 gdv=95.8 vout=0.588
+VC 0.15 g=67.93 f3=0.901 pk=0.00 dip=1.37 gdv=95.4 vout=0.588
+VC 0.20 g=67.93 f3=0.907 pk=0.00 dip=1.44 gdv=94.1 vout=0.589
+VC 0.25 g=67.93 f3=0.927 pk=0.00 dip=1.39 gdv=92.8 vout=0.589
+VC 0.30 g=67.95 f3=0.984 pk=0.00 dip=1.44 gdv=85.2 vout=0.590
+VC 0.35 g=67.98 f3=1.145 pk=0.00 dip=1.47 gdv=66.4 vout=0.592
+VC 0.40 g=68.06 f3=1.593 pk=0.00 dip=0.89 gdv=12.5 vout=0.595
+VC 0.45 g=68.22 f3=1.768 pk=3.14 dip=0.00 gdv=257.5 vout=0.598
+VC 0.50 g=68.38 f3=1.698 pk=12.00 dip=0.00 gdv=1108.2 vout=0.601
+VC 0.55 g=68.51 f3=1.590 pk=21.36 dip=0.00 gdv=3416.5 vout=0.603
+VC 0.60 g=68.61 f3=1.488 pk=9.98 dip=0.00 gdv=957.7 vout=0.605
+VC 0.65 g=68.69 f3=1.398 pk=6.32 dip=0.00 gdv=601.8 vout=0.606
+VC 0.70 g=68.76 f3=1.321 pk=4.39 dip=0.00 gdv=446.3 vout=0.607
+CL 20f sch g=67.98 f3=3.496 pk=0.74 dip=1.70 gdv=180.5 vout=0.604
+CL 20f post g=67.93 f3=2.574 pk=0.00 dip=2.07 gdv=98.2 vout=0.588
+CL 50f sch g=67.98 f3=1.059 pk=0.00 dip=1.46 gdv=83.3 vout=0.604
+CL 50f post g=67.93 f3=0.899 pk=0.00 dip=1.37 gdv=95.8 vout=0.588
+CL 100f sch g=67.98 f3=0.574 pk=0.00 dip=1.33 gdv=129.4 vout=0.604
+CL 100f post g=67.93 f3=0.521 pk=0.00 dip=1.29 gdv=144.2 vout=0.588
+Cpd 200f sch g=67.98 f3=0.982 pk=0.00 dip=1.37 gdv=84.5 vout=0.604
+Cpd 200f post g=67.93 f3=0.836 pk=0.00 dip=1.38 gdv=98.2 vout=0.588
+Cpd 300f sch g=67.98 f3=1.010 pk=0.00 dip=1.34 gdv=85.3 vout=0.604
+Cpd 300f post g=67.93 f3=0.859 pk=0.00 dip=1.34 gdv=98.6 vout=0.588
+Cpd 450f sch g=67.98 f3=1.059 pk=0.00 dip=1.46 gdv=83.3 vout=0.604
+Cpd 450f post g=67.93 f3=0.899 pk=0.00 dip=1.37 gdv=95.8 vout=0.588
+Cpd 800f sch g=67.98 f3=1.208 pk=0.00 dip=1.60 gdv=69.2 vout=0.604
+Cpd 800f post g=67.93 f3=1.008 pk=0.00 dip=1.49 gdv=78.4 vout=0.588

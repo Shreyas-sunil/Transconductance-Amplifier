@@ -1,0 +1,16 @@
+avParameters(
+  ?inputLayout ( "df2" "IMCD_PROJ" )
+  ?cellName "TIA_NOISELESS_LAY"
+  ?viewName "layout"
+  ?rulesFile "/home/buet/cadence/gpdk090_v4.6/assura/drc.rul"
+  ?runName "TIA"
+  ?workingDirectory "/home/buet/tia_lay/drc"
+  ?flagNon45 t
+  ?flagOffGrid .005
+  ?userUnits "micron"
+  ?overwrite t
+  ?textPriOnly nil
+  ?joinPins top
+  ?modifyHierarchy nil
+  ?avrpt t
+)

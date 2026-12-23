@@ -1,0 +1,4 @@
+libraries/** -text
+gds/** -text
+raw_layout_results/** -text
+SHA256SUMS -text

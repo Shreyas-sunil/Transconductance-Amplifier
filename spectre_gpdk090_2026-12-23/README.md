@@ -227,5 +227,7 @@ Abdollahi et al., IEEE Access 13:33521, 2025 ([PDF](https://repositum.tuwien.at/
 2. `scripts/t.py`: test runner. `scripts/opt.py`: stability check and re-sizing (imports `t.py`). `scripts/figs.py`: figures.
 3. `data/`: numeric results. Run `python3 scripts/figs.py` from this folder to redraw figures 01 to 13.
 4. `fig/`: figures.
+5. `layout/`: layout report, data, netlists and scripts.
+6. `cadence/`: Virtuoso libraries, GDS and raw layout results.
 
 Scripts run inside the VM next to the Virtuoso netlists (Python 2.6, `spectre` on PATH).

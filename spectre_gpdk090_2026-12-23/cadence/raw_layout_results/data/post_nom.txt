@@ -1,0 +1,14 @@
+NODES C3.M2=0.0013 Cbn.M2=0.0013 Cf.M2=0.0013 M1_d=0.5874 M1_g=0.6785 M1_s=0.3099 M2_d=0.6779 M2_g=0.3096 M2_s=0.0015 M3_d=0.6774 M3_g=0.5881 M3_s=0.1693 Mb_d=0.3090 Mb_g=0.3806 Mb_s=0.0007 Mdn_d=0.3805 Mdn_g=0.3807 Mdn_s=0.0004 Mr3_d=0.1677 Mr3_g=0.1000 Mr3_s=0.0010 R1_m=0.9977 R1_p=0.5889 R2_m=0.9958 R2_p=0.6842 R3_m=0.0023 R3_p=0.1660 Rf_m=0.3806 Rf_p=0.3807 gnd_1=0.0003 gnd_2=0.0004 gnd_3=0.0008 gnd_4=0.0008 gnd_5=0.0010 gnd_6=0.0013 gnd_7=0.0013 gnd_8=0.0013 in=0.3096 in_1=0.3096 in_2=0.3096 in_3=0.3096 out=0.5884 out_1=0.5884 out_2=0.5881 out_3=0.5879 s3=0.1680 s3_1=0.1677 s3_2=0.1670 s3_3=0.1670 vbf=0.3806 vbf_1=0.3806 vbf_2=0.3806 vbn=0.3807 vbn_1=0.3807 vbn_2=0.3807 vbn_3=0.3807 vbn_4=0.3807 vc=0.1000 vc_1=0.1000 vdd=1.0000 vdd_1=0.9981 vdd_2=0.9979 x=0.6785 x_1=0.6785 x_2=0.6789 x_3=0.6811
+OP M1 id=162.4u gm=2.631m gds=0.434m vgs=0.369 vds=0.278 vdsat=0.097 vth=0.276 region=2.0
+OP M2 id=642.6u gm=9.638m gds=1.302m vgs=0.308 vds=0.676 vdsat=0.103 vth=0.202 region=2.0
+OP M3 id=386.1u gm=3.851m gds=0.599m vgs=0.419 vds=0.508 vdsat=0.151 vth=0.234 region=2.0
+OP Mb id=162.4u gm=1.783m gds=0.129m vgs=0.380 vds=0.308 vdsat=0.148 vth=0.229 region=2.0
+OP Mdn id=20.0u gm=0.215m gds=0.015m vgs=0.380 vds=0.380 vdsat=0.151 vth=0.226 region=2.0
+OP Mr3 id=1.0u gm=0.025m gds=0.004m vgs=0.099 vds=0.167 vdsat=0.043 vth=0.261 region=3.0
+NOM g=67.93 f3=0.899 pk=0.00 dip=1.37 gdv=95.8 vout=0.588 In=6.99 N25=482 irms=341 sens=4.79 Vrms_out=848.5uV
+SPOT 0.01G=7.00 0.1G=6.54 0.5G=6.92 1G=8.11 2G=11.84 2.5G=14.06
+NOISE%% Mb=70.6 R1=14.7 M1=6.1 M2=3.9 Rp33=1.2 R2=1.2 Rp36=0.3 R3=0.3 Rp39=0.3 Rf=0.3
+POWER 1.211 mW
+Z@0.001G Zin=40.9 Zout=2530.4 vdd2out=-0.6dB
+Z@1G Zin=61.8 Zout=1808.2 vdd2out=-0.3dB
+Z@2.5G Zin=119.6 Zout=1175.8 vdd2out=-0.2dB

@@ -1,0 +1,12 @@
+STEP overshoot=0.0% settle2%=814ps rise=406ps
+EYE 1G clean h=48.71mV (98% of swing) w=0.75UI jpp=12.3ps
+EYE 2.5G clean h=36.02mV (72% of swing) w=0.90UI jpp=32.6ps
+EYE 3G clean h=31.88mV (64% of swing) w=0.90UI jpp=40.4ps
+EYE 5G clean h=13.68mV (27% of swing) w=0.75UI jpp=66.2ps
+EYE 2.5G noisy h=33.49mV (67% of swing) w=0.82UI jpp=44.7ps
+EYE 5G noisy h=12.16mV (24% of swing) w=0.70UI jpp=68.0ps
+LIN dcgain=2509 1dB_overload=152uA vout(0/100u/300u)=0.588/0.838/0.995
+THD 10uA=0.05%
+THD 20uA=0.15%
+THD 50uA=1.05%
+THD 100uA=24.58%

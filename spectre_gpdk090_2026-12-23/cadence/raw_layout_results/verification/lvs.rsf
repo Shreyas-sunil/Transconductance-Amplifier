@@ -1,0 +1,16 @@
+avParameters(
+  ?inputLayout ( "df2" "IMCD_PROJ" )
+  ?cellName "TIA_NOISELESS_LAY"
+  ?viewName "layout"
+  ?rulesFile "/home/buet/cadence/gpdk090_v4.6/assura/extract.rul"
+  ?runName "TIA"
+  ?workingDirectory "/home/buet/tia_lay/lvs"
+  ?overwrite t
+  ?avrpt t
+  ?technology "gpdk090"
+  ?techLib "/home/buet/cds_work/assura_tech.lib"
+)
+load( "/home/buet/cadence/gpdk090_v4.6/assura/compare.rul" )
+avCompareRules( schematic( netlist( cdl "/home/buet/tia_lay/tia.cdl" ) ) )
+avCompareRules( bind( net("*[*]" "*<*>") ) mergeSplitGate( sameOrder ) autoPinSwap(t 3000) )
+avLVS()

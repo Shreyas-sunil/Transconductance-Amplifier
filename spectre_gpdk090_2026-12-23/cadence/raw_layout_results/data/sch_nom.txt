@@ -1,0 +1,14 @@
+NODES in=0.3110 out=0.6039 s3=0.1750 vbf=0.3802 vbn=0.3802 vc=0.1000 vdd=1.0000 x=0.6772
+OP M1 id=157.3u gm=2.579m gds=0.422m vgs=0.366 vds=0.293 vdsat=0.096 vth=0.276 region=2.0
+OP M2 id=653.0u gm=9.754m gds=1.317m vgs=0.311 vds=0.677 vdsat=0.103 vth=0.204 region=2.0
+OP M3 id=412.7u gm=3.969m gds=0.625m vgs=0.429 vds=0.502 vdsat=0.155 vth=0.238 region=2.0
+OP Mb id=157.3u gm=1.762m gds=0.126m vgs=0.380 vds=0.311 vdsat=0.146 vth=0.233 region=2.0
+OP Mdn id=20.0u gm=0.215m gds=0.015m vgs=0.380 vds=0.380 vdsat=0.151 vth=0.225 region=2.0
+OP Mr3 id=1.0u gm=0.025m gds=0.004m vgs=0.100 vds=0.175 vdsat=0.043 vth=0.262 region=3.0
+NOM g=67.98 f3=1.059 pk=0.00 dip=1.46 gdv=83.3 vout=0.604 In=7.05 N25=467 irms=384 sens=5.40 Vrms_out=961.9uV
+SPOT 0.01G=7.05 0.1G=6.48 0.5G=6.83 1G=7.92 2G=11.39 2.5G=13.45
+NOISE%% Mb=69.4 R1=14.7 M1=8.2 M2=5.1 R2=1.6 R3=0.4 M3=0.3 Rf=0.2 Mr3=0.1 Mdn=0.0
+POWER 1.243 mW
+Z@0.001G Zin=38.0 Zout=2544.0 vdd2out=-0.5dB
+Z@1G Zin=46.8 Zout=1962.5 vdd2out=0.4dB
+Z@2.5G Zin=105.3 Zout=1496.4 vdd2out=1.8dB
