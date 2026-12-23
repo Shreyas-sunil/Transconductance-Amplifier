@@ -1,0 +1,12 @@
+metric,unit,base_paper_chip_measured,base_circuit_rebuilt_schematic,new_schematic,new_post_layout_estimated
+technology,,0.35um 3.3V devices,gpdk090 1.0V,gpdk090 1.0V,gpdk090 1.0V
+gain,dBohm,~69,67.69,67.98,67.93
+bandwidth,GHz,~1.7,0.874,1.059,0.899
+avg_input_noise,pA/rtHz,~6,7.34,7.05,6.99
+noise_to_2.5GHz,nA,,519,467,482
+Cin,pF,0.45,0.45,0.45,0.45
+power,mW,~7.4,0.601,1.243,1.211
+area,mm2,~0.01,,,0.027
+FOM2_gain_x_BW_over_P,ohm.GHz/mW,647 (calculated),3525,2135,1850
+FOM1_with_Cin_and_noise,,48.5 (calculated),216,136,119
+eye_2.5Gbps_pct_of_swing,%,,69,78,72
